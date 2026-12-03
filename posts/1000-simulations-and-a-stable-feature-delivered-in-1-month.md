@@ -9,6 +9,7 @@ categories: ["AI", "DevelopmentUpdates"]
 tags: ["Open-Chat", "Little World", "Simulations", "LLM", "Testing", "Social-Tech"]
 image: "/static/assets/little_world_simulations/cover.jpg"
 video: "/static/assets/little_world_simulations/preview.mp4"
+youtube: "VG92BrrRyJI"
 ---
 
 Hello everybody.
