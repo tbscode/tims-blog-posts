@@ -8,7 +8,7 @@ author: "Tim Schupp"
 categories: ["AI", "DevelopmentUpdates"]
 tags: ["Open-Chat", "Little World", "Simulations", "LLM", "Testing", "Social-Tech"]
 image: "/static/assets/little_world_simulations/cover.jpg"
-video: "VG92BrrRyJI"
+video: "/static/assets/little_world_simulations/preview.mp4"
 ---
 
 Hello everybody.

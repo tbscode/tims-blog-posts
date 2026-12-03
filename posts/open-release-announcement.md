@@ -6,7 +6,7 @@ featured: true
 postOfTheMonth: true
 highlight: true
 image: "/static/assets/open_chat_release/cover.jpg"
-video: "k4_KK-o8jEU"
+video: "/static/assets/open_chat_release/open-chat-release.mp4"
 author: "Tim Schupp"
 categories: ["AI", "DevelopmentUpdates"]
 tags: ["Open-Chat", "Open-Source", "LLM", "Self-Hosting", "AI", "Privacy", "Announcement"]
