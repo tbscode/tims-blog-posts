@@ -5,7 +5,6 @@ date: "2026-09-20"
 featured: false
 postOfTheMonth: false
 author: "Tim Schupp"
-coAuthors: ["Tim Benjamin Software"]
 categories: ["AI", "Programming"]
 tags: ["AI", "Local LLM", "Open-Source", "Privacy", "Europe", "Opinion"]
 ---
