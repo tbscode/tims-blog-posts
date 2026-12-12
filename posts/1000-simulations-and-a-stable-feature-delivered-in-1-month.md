@@ -5,7 +5,7 @@ date: "2026-12-01"
 featured: true
 postOfTheMonth: false
 author: "Tim Schupp"
-coAuthors: ["Little World", "Tim Benjamin Software"]
+coAuthors: ["Little World"]
 categories: ["AI", "DevelopmentUpdates"]
 tags: ["Open-Chat", "Little World", "Simulations", "LLM", "Testing", "Social-Tech"]
 image: "/static/assets/little_world_simulations/cover.jpg"
