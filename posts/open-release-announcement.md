@@ -4,7 +4,7 @@ description: "Open-chat is a portable, composable, self-hostable platform for so
 date: "2026-10-03"
 featured: true
 postOfTheMonth: true
-ribbon: "new"
+effect: "signal"
 image: "/static/assets/open_chat_release/cover.jpg"
 video: "/static/assets/open_chat_release/open-chat-release.mp4"
 youtube: "k4_KK-o8jEU"
