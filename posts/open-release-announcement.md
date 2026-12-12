@@ -4,11 +4,11 @@ description: "Open-chat is a portable, composable, self-hostable platform for so
 date: "2026-10-03"
 featured: true
 postOfTheMonth: true
-highlight: true
 image: "/static/assets/open_chat_release/cover.jpg"
 video: "/static/assets/open_chat_release/open-chat-release.mp4"
 youtube: "k4_KK-o8jEU"
 author: "Tim Schupp"
+coAuthors: ["Tim Benjamin Software"]
 categories: ["AI", "DevelopmentUpdates"]
 tags: ["Open-Chat", "Open-Source", "LLM", "Self-Hosting", "AI", "Privacy", "Announcement"]
 ---

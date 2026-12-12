@@ -5,6 +5,7 @@ date: "2025-11-07"
 featured: false
 postOfTheMonth: false
 author: "Tim Schupp"
+coAuthors: ["Tim Benjamin Software"]
 categories: ["DevOps", "Automation", "Peer-Networks", "Networking"]
 tags: ["Open-Chat", "Libp2p", "federation", "msgmate", "msgmate.io"]
 ---

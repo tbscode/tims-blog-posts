@@ -5,6 +5,7 @@ date: "2026-06-07"
 featured: false
 postOfTheMonth: false
 author: "Tim Schupp"
+coAuthors: ["Tim Benjamin Software"]
 categories: ["Networking", "Peer-Networks", "P2P"]
 tags: ["VPN", "Libp2p", "Decentralized", "Open-Chat"]
 ---

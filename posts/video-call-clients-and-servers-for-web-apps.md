@@ -5,6 +5,7 @@ date: "2024-03-12T16:56:47+06:00"
 featured: true
 postOfTheMonth: false
 author: "Tim Schupp"
+coAuthors: ["Little World"]
 categories: ["Programming", "Web Development"]
 tags: ["React", "Video Conferencing", "Cross-Platform"]
 ---
